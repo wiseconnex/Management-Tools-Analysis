@@ -25,6 +25,16 @@ import time
 
 warnings.filterwarnings("ignore")
 
+# Add project root to path for correct module resolution
+import sys
+import os
+
+# Get parent directory of current file to ensure we can find app package
+_CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+_PROJECT_ROOT = os.path.abspath(os.path.join(_CURRENT_DIR, ".."))
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
 # Import tools dictionary and database manager
 from app.core.tools import (
     tool_file_dic,
