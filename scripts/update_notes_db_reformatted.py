@@ -5,7 +5,6 @@ import sys
 from pathlib import Path
 
 # Add parent directory to path for config imports
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 def update_notes_database_with_reformatted():
     """Update the database with reformatted notes from the CSV file"""

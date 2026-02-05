@@ -7,14 +7,13 @@ import sys
 import os
 
 # Add parent directory to path for database imports (same as app.py)
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 # Import the same way as app.py
 import warnings
 warnings.filterwarnings('ignore')
 
-from tools import tool_file_dic
-from database import get_database_manager
+from app.core.tools import tool_file_dic
+from app.core.database import get_database_manager
 
 # Import centralized source mapping
 from fix_source_mapping import (

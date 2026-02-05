@@ -8,7 +8,6 @@ import sys
 import os
 
 # Add dashboard_app to path
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'dashboard_app'))
 
 def debug_dataframe_columns():
     """Debug the DataFrame column names vs translated source names"""

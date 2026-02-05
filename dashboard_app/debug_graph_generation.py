@@ -18,9 +18,8 @@ import plotly.graph_objects as go
 from pathlib import Path
 
 # Add parent directory to path for imports
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from database import get_database_manager
+from app.core.database import get_database_manager
 from fix_source_mapping import map_display_names_to_source_ids, DBASE_OPTIONS
 
 # Import figure creation functions

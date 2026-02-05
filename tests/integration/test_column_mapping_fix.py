@@ -5,7 +5,6 @@ Test script to verify the column mapping fix for translated English names
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(__file__))
 
 # Import the translation functions
 from translations import translate_source_name, get_text

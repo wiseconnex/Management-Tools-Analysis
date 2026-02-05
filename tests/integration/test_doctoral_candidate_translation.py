@@ -5,7 +5,6 @@ Test script to verify the "Investigador Principal" -> "Doctoral Candidate" trans
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(__file__))
 
 # Import the translation functions
 from translations import get_text

@@ -11,7 +11,6 @@ accessing DataFrame data, while still displaying translated names in the UI.
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(__file__))
 
 from fix_source_mapping import DBASE_OPTIONS
 from translations import translate_source_name

@@ -9,8 +9,6 @@ import os
 import pandas as pd
 
 # Add parent directory to path for imports
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.insert(0, os.path.dirname(__file__))
 
 from fix_source_mapping import (
     enhanced_display_names_to_ids,

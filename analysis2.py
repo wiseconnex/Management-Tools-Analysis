@@ -82,7 +82,7 @@ from prompts import system_prompt_1, system_prompt_2, temporal_analysis_prompt_1
     prompt_6_single_analysis, prompt_6_correlation, prompt_conclusions_standalone, prompt_conclusions_comparative, \
     prompt_sp, prompt_abstract
 # Tools Dictionary
-from tools import tool_file_dic
+from app.core.tools import tool_file_dic
 
 # Change the plt.ion() line to plt.ioff() to disable interactive mode
 plt.ioff()

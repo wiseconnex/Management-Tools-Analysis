@@ -2,9 +2,8 @@ import sys
 import os
 
 # Add the project root to the Python path
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from database import DatabaseManager
+from app.core.database import DatabaseManager
 from fix_source_mapping import map_display_names_to_source_ids
 
 def run_test():

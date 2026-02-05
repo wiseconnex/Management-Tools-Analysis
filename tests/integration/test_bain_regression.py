@@ -5,12 +5,10 @@ Test script to reproduce the regression analysis issue specifically for Bain sou
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.insert(0, os.path.dirname(__file__))
 
 import pandas as pd
 import numpy as np
-from database import get_database_manager
+from app.core.database import get_database_manager
 from fix_source_mapping import map_display_names_to_source_ids, enhanced_display_names_to_ids
 from fix_dataframe_indexing import create_translation_mapping, get_original_column_name, safe_dataframe_column_access
 from translations import translate_source_name

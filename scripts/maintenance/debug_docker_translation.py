@@ -12,7 +12,6 @@ import pandas as pd
 from pathlib import Path
 
 # Add dashboard_app to path
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'dashboard_app'))
 
 def analyze_database_structure():
     """Analyze the database structure and content"""
@@ -150,7 +149,7 @@ def simulate_data_retrieval():
     print("="*60)
     
     try:
-        from database import get_database_manager
+        from app.core.database import get_database_manager
         from fix_source_mapping import map_display_names_to_source_ids
         
         # Test with English Bain names

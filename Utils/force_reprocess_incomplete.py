@@ -14,7 +14,6 @@ import argparse
 from pathlib import Path
 
 # Add the project root to the Python path
-sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 # Import utility functions from crossref.py
 from Utils.crossref import (

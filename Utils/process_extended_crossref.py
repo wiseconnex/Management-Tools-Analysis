@@ -10,7 +10,6 @@ from pathlib import Path
 import argparse
 
 # Add parent directory to path to import crossref module
-sys.path.append(str(Path(__file__).parent.parent))
 from Utils.crossref import process_specific_tool, setup_logging, get_incomplete_tools
 
 def main():

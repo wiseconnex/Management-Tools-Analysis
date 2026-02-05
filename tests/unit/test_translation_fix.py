@@ -7,7 +7,6 @@ import os
 import sys
 
 # Add dashboard_app to path
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'dashboard_app'))
 
 def test_source_mapping_fix():
     """Test that the source mapping fix works correctly"""

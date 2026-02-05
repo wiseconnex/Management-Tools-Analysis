@@ -6,7 +6,6 @@ Tests that the function always returns a tuple (figure, equations_content)
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(__file__))
 
 # Import the fixed function
 from app import update_regression_analysis

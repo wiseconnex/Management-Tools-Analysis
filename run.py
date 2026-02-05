@@ -17,10 +17,6 @@ Examples:
 
 import argparse
 import sys
-from pathlib import Path
-
-project_root = Path(__file__).parent
-sys.path.insert(0, str(project_root))
 
 
 def run_dashboard(port: int = 8050, debug: bool = False) -> None:

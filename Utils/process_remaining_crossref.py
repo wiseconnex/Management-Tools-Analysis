@@ -14,7 +14,6 @@ import argparse
 from datetime import datetime, timedelta
 
 # Add parent directory to path to import crossref module
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from Utils.crossref import get_indexed_tools, get_incomplete_tools, read_input_csv, get_project_root, setup_logging
 
 def get_remaining_tools():

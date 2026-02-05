@@ -25,7 +25,7 @@ from pathlib import Path
 from datetime import datetime
 
 from config import get_config
-from database import get_database_manager
+from app.core.database import get_database_manager
 from data_processor import get_data_processor
 
 

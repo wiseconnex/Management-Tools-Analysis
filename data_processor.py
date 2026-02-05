@@ -11,7 +11,7 @@ import os
 from datetime import datetime
 
 from config import get_config
-from tools import tool_file_dic
+from app.core.tools import tool_file_dic
 
 
 class DataProcessor:
@@ -73,7 +73,7 @@ class DataProcessor:
         Returns:
             Dictionary with processing statistics
         """
-        from database import get_database_manager
+        from app.core.database import get_database_manager
 
         db = get_database_manager()
         stats = {"processed": 0, "skipped": 0, "errors": 0}

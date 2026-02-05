@@ -5,7 +5,6 @@ Test script to verify the translation fix works correctly.
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(__file__))
 
 from translations import translate_source_name, enhanced_translate_source_name
 from fix_source_mapping import map_display_names_to_source_ids, DBASE_OPTIONS

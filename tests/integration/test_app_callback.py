@@ -6,10 +6,9 @@ This simulates the exact same logic as update_main_content callback.
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import pandas as pd
-from database import get_database_manager
+from app.core.database import get_database_manager
 from fix_source_mapping import map_display_names_to_source_ids, DBASE_OPTIONS as dbase_options
 
 # Import the figure creation functions

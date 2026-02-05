@@ -6,7 +6,6 @@ import sys
 from pathlib import Path
 
 # Add parent directory to path for config imports
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 def create_notes_database():
     """Create a database with DOI links and notes for management tools from Excel file"""

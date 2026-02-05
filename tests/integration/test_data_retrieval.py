@@ -5,7 +5,6 @@ import sys
 import os
 
 # Add parent directory to path to allow direct script execution
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 # Mock the database manager before it's imported by the app
 db_manager_mock = MagicMock()

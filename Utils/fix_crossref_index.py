@@ -12,7 +12,6 @@ import logging
 from datetime import datetime
 
 # Add parent directory to path to import crossref module
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from Utils.crossref import get_project_root, setup_logging
 
 def setup_script_logging():

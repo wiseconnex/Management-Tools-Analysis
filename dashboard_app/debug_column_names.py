@@ -6,15 +6,13 @@ when using translated English names for Bain sources.
 
 import sys
 import os
-sys.path.insert(0, os.path.dirname(__file__))
 
 # Import necessary modules
 from translations import translate_source_name, get_text
 from fix_source_mapping import map_display_names_to_source_ids, DBASE_OPTIONS as dbase_options, DISPLAY_NAMES
 
 # Add parent directory to path for database imports
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from database import get_database_manager
+from app.core.database import get_database_manager
 from translations import get_tool_name
 
 def debug_column_names():
