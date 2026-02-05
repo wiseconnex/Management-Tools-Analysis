@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: lint-and-validate
+        name: Lint and Validate
+        entry: python -m flake8 . --max-line-length=120 --ignore=E501,W503 && mypy . --no-error-summary
+        pass_filenames: false
+        language: python
